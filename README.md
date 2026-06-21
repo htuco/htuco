@@ -2,7 +2,7 @@
 
 Software engineering student at **FIT Mostar** (Univ. "Džemal Bijedić"), currently interning at **[Symphony](https://symphony.is)**. I build full-stack and mobile apps — usually with **Flutter + Firebase** or **.NET + Angular**, and lately a lot of **Next.js + Supabase**.
 
-📍 Mostar / Vitez, Bosnia and Herzegovina
+📍 Mostar / Sarajevo, Bosnia and Herzegovina
 📫 [hamza.tuco@edu.fit.ba](mailto:hamza.tuco@edu.fit.ba) · 🌐 [hamza-tuco.web.app](https://hamza-tuco.web.app) · 💼 [LinkedIn](https://linkedin.com/in/hamzatuco)
 
 ---
