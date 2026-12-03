@@ -43,7 +43,7 @@ I build full-stack and mobile apps, usually with **Next.js + Supabase**, **React
 
 - 💼 Junior Software Engineer at **Symphony**
 - 🎓 Fourth-year Software Engineering student at **FIT Mostar**
-- 🏅 **Claude Certified Developer**
+- 🌱 Always building and learning through new projects. Hit me up if you have an idea!
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=htuco&hide_border=true&theme=github-dark-blue" />
