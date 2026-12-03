@@ -1,9 +1,10 @@
 # Hi, I'm Hamza 👋
 
-Junior Software Engineer at **[Symphony](https://symphony.is)** and a fourth-year Software Engineering student at **FIT Mostar** (Univ. "Džemal Bijedić"). I build full-stack and mobile apps — usually with **Next.js + Supabase**, **React + Node.js / FastAPI**, or **Flutter + Firebase**.
+I build full-stack and mobile apps, usually with **Next.js + Supabase**, **React + Node.js / FastAPI** or **Flutter + Firebase**.
 
-📍 Vitez / Sarajevo, Bosnia and Herzegovina
-📫 [htuco04@gmail.com](mailto:htuco04@gmail.com) · 🌐 [hamza-tuco.vercel.app](https://hamza-tuco.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/hamzatuco/)
+<a href="https://hamza-tuco.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hamza--tuco.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio: hamza-tuco.vercel.app" /></a>
+<a href="https://www.linkedin.com/in/hamzatuco/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjgzMSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn" /></a>
+<a href="mailto:htuco04@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 ---
 
@@ -38,72 +39,17 @@ Junior Software Engineer at **[Symphony](https://symphony.is)** and a fourth-yea
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
-Currently working toward: **Claude Certified Developer**.
+## 🚀 Right now
+
+- 💼 Junior Software Engineer at **Symphony**
+- 🎓 Fourth-year Software Engineering student at **FIT Mostar**
+- 🤖 Working toward **Claude Certified Developer**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=htuco&hide_border=true&theme=github-dark-blue" />
+  <img src="https://streak-stats.demolab.com?user=htuco&hide_border=true" alt="GitHub streak" />
+</picture>
 
 ---
 
-## ✨ Featured projects
-
-### [Task Manager](https://github.com/sejfudin/Support-Inbox-Intelligence) · Symphony, Futures Experts Program
-Internship and ticketing platform with multi-tenant workspaces, live updates, and AI ticket summaries.
-`React 19` `Vite` `Node.js` `Express` `MongoDB` `Socket.IO` `Tailwind CSS` `Groq`
-
-### [Onboardly](https://github.com/AI-Hackaton-2026/heap-onboarding-assistant) · FEP AI Hackathon 2026, Team Heap
-AI onboarding assistant that answers questions from a team's codebase and documents, with citations, and generates onboarding courses.
-`Next.js` `React` `TypeScript` `Supabase` `Prisma` `Gemini`
-
-### [HeapPay](https://github.com/htuco/heappay)
-Digital wallet covering cards, balances, users, and transactions.
-`React` `Vite` `Redux` `FastAPI` `Python` `PostgreSQL`
-
-### [Plaza](https://github.com/htuco/plaza) · [live →](https://plaza-games.vercel.app)
-Multiplayer party-game hub where players join a room with a four-character code. Games run as isolated modules with server-authoritative state.
-`Next.js` `React` `TypeScript` `Supabase` `Drizzle`
-
-### [FitGate](https://github.com/htuco/FitGate) · [live →](https://fitgate-iot.web.app)
-Gym access-control and locker system using RFID/NFC hardware, with a real-time entry log.
-`Flutter` `Firebase` `RFID/NFC`
-
-### Flair *(in development)*
-Social network with posts, stories, groups, notifications, and role-based access.
-`Angular` `.NET` `SQL Server` `Azure DevOps`
-
-### DeadShot · 🏆 3rd place — FIT Coding Challenge 2025
-3D wave-based shooter built in Unity. [Watch the trailer →](https://hamza-tuco.vercel.app/media/projects/deadshot/trailer.mp4)
-`Unity` `C#` `VFX`
-
-### BP-Snack
-Two Flutter apps, an admin panel and a TV client, that show restaurant offers. Firebase pushes changes instantly.
-`Flutter` `Firebase`
-
----
-
-## 📦 Other projects
-
-| Project | What | Stack |
-|---|---|---|
-| [Torvin](https://github.com/htuco/Torvin) | Digital wallet for storing payment cards and tracking transactions | `Flutter` `Firebase` |
-| [Cloudy](https://github.com/htuco/Cloudy) | Weather app | `Flutter` |
-
----
-
-## 📊 GitHub stats
-
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=htuco&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=htuco&layout=compact&hide_border=true&langs_count=8" />
-</p>
-
----
-
-## 🎓 A bit more about me
-
-- 💼 Junior Software Engineer, Symphony (Sep 2026 – present); previously Software Engineering Intern in the Futures Experts Program (Mar – Sep 2026)
-- 🎓 BSc Software Engineering, Univ. "Džemal Bijedić" Mostar (2023 – present)
-- 🏅 Valedictorian — MSTŠ Travnik (2023)
-- 🏆 3rd place, Game Development — FIT Coding Challenge 2025
-- 🤖 FEP AI Hackathon 2026 — Symphony, Team Heap
-- 📜 Anthropic certifications: Claude Code in Action, Building with the Claude API, Introduction to Agent Skills, Introduction to MCP
-- 🌍 Languages: Bosnian (native), English (professional)
-
-Always happy to chat about full-stack, real-time apps, or a good side project. Drop me a line.
+👉 Projects, experience and contact live on my site: **[hamza-tuco.vercel.app](https://hamza-tuco.vercel.app)**
